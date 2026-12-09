@@ -1,0 +1,37 @@
+[
+    {
+        "id": "6751a2c3e8f1a",
+        "tarih": "2026-12-03",
+        "cisim": "Ay",
+        "hava": "Açık",
+        "not": "Dolunaya yakın. Dürbünle Tycho krateri ve ışınları net seçildi."
+    },
+    {
+        "id": "6750f1b29c4d7",
+        "tarih": "2026-12-01",
+        "cisim": "Gezegen",
+        "hava": "Parçalı bulutlu",
+        "not": "Jüpiter doğu ufkunda parlaktı, dört uydusundan üçü görünüyordu."
+    },
+    {
+        "id": "674e88d1a7b30",
+        "tarih": "2026-11-17",
+        "cisim": "Meteor",
+        "hava": "Açık",
+        "not": "Leonid yağmuru: bir saatte 9 meteor saydım, biri çok parlaktı."
+    },
+    {
+        "id": "674a2f6e5d912",
+        "tarih": "2026-11-08",
+        "cisim": "Takımyıldız",
+        "hava": "Bulutlu",
+        "not": ""
+    },
+    {
+        "id": "6b1341b3d1e16",
+        "tarih": "2026-12-02",
+        "cisim": "Ay",
+        "hava": "Parçalı bulutlu",
+        "not": "dolunay"
+    }
+]
